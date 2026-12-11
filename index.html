@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kayseri Şehir Rehberi | Kültür • Doğa • Gastronomi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Üst Menü (Floating Pill Navbar) -->
+  <header class="site-header-container">
+    <div class="container">
+      <div class="site-header-floating">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="#b91c1c"/>
+              <path d="M16 6L24 14V25H8V14L16 6Z" fill="white"/>
+              <rect x="13" y="18" width="6" height="7" fill="#b91c1c"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">KAYSERİ <span>REHBERİ</span></span>
+            <span class="logo-subtitle">KÜLTÜR • DOĞA • GASTRONOMİ</span>
+          </div>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active"><span class="nav-icon">🏠</span> Ana Sayfa</a></li>
+            <li><a href="turistik.html" class="nav-link"><span class="nav-icon">⛰️</span> Turistik Yerler</a></li>
+            <li><a href="yemekler.html" class="nav-link"><span class="nav-icon">🍽️</span> Yemekler</a></li>
+            <li><a href="muzeler.html" class="nav-link"><span class="nav-icon">🏛️</span> Müzeler</a></li>
+            <li><a href="iletisim.html" class="nav-link"><span class="nav-icon">✉️</span> İletişim</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-right">
+          <a href="turistik.html" class="weather-badge" title="Erciyes Kayak Merkezi">
+            <span>⛰️</span> Erciyes 3.917m • 12°C ☀️
+          </a>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Karanlık Modu Aç/Kapat">🌙</button>
+          <a href="turistik.html" class="btn-cta">Keşfetmeye Başla →</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero (Karşılama) Alanı -->
+    <section class="hero">
+      <img src="img/kayseri-genel.jpg" alt="Kayseri ve Erciyes Dağı Manzarası" class="hero-img">
+      <div class="hero-overlay">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Tarihin, Doğanın ve Lezzetin Başkenti: Kayseri</h1>
+            <p>6000 yıllık köklü tarihi, görkemli Erciyes Dağı, Selçuklu mirası ve dünyaca ünlü mutfağıyla İç Anadolu'nun parlayan yıldızını keşfedin.</p>
+            <a href="turistik.html" class="btn btn-primary">Gezilecek Yerleri Gör</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sayılarla Kayseri -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number">3.917 m</span>
+            <span class="stat-label">Erciyes Zirve Yüksekliği</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">6.000+</span>
+            <span class="stat-label">Yıllık Kültepe Tarihi</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">8+</span>
+            <span class="stat-label">Coğrafi İşaretli Lezzet</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Tarihi & Tematik Müze</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kayseri'nin Tarihçesi -->
+    <section class="section history-section">
+      <div class="container">
+        <h2 class="section-title">Kayseri'nin Tarihçesi</h2>
+        <div class="history-grid">
+          <div class="history-intro">
+            <h3>6.000 Yıllık Kadim Medeniyet</h3>
+            <p>
+              İç Anadolu'nun en köklü yerleşim merkezlerinden biri olan Kayseri, tarih boyunca ticaret yollarının kesişim noktası olmuştur. Kültepe'de başlayan yazılı tarih serüveni; Hitit, Roma, Bizans, Selçuklu ve Osmanlı dönemleriyle zenginleşerek günümüze ulaşmıştır.
+            </p>
+            <p>
+              Roma döneminde İmparator Augustus'a ithafen <strong>"Caesarea"</strong> adını alan şehir, zamanla Türkçeleşerek bugünkü <strong>Kayseri</strong> ismini almıştır.
+            </p>
+          </div>
+
+          <div class="history-timeline">
+            <div class="timeline-item">
+              <span class="timeline-era">MÖ 2000 • Asur & Hitit</span>
+              <h4>Kültepe ve İlk Yazılı Belgeler</h4>
+              <p>Anadolu'nun ilk yazılı kil tabletleri Kültepe Kaniş-Karum'da ortaya çıktı ve bölge uluslararası ticaretin merkezi oldu.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-era">MÖ 17 - MS 1071 • Roma & Bizans</span>
+              <h4>Caesarea Dönemi</h4>
+              <p>Kapadokya Krallığı'nın ardından Roma eyaleti olan şehirde surlar, kaya oyma kiliseler ve Kayseri Kalesi'nin temelleri atıldı.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-era">1082 - 1308 • Selçuklu</span>
+              <h4>Altın Çağ ve İlim Merkezi</h4>
+              <p>Anadolu Selçuklu Devleti'nin ikinci başkenti sayılan şehir; Gevher Nesibe Şifahanesi, Hunat Hatun Külliyesi ve Ulu Cami ile donatıldı.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-era">1515 - Günümüz • Osmanlı & Cumhuriyet</span>
+              <h4>Mimar Sinan'dan Modern Sanayiye</h4>
+              <p>Başmimar Mimar Sinan'ı yetiştiren Kayseri, Cumhuriyet döneminde kurulan ilk uçak ve dokuma fabrikalarıyla modern sanayinin öncüsü oldu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Öne Çıkanlar -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Öne Çıkan Rotalar</h2>
+        <div class="grid-3">
+          <article class="card">
+            <img src="img/erciyes.jpg" alt="Erciyes Kayak Merkezi" class="card-img">
+            <div class="card-body">
+              <span class="card-meta">Turizm & Doğa</span>
+              <h3>Erciyes Kayak Merkezi</h3>
+              <p>3917 metre yüksekliğiyle İç Anadolu'nun zirvesi ve Türkiye'nin önde gelen kış turizmi merkezi.</p>
+              <a href="turistik.html" class="btn btn-outline">Tüm Turistik Yerler</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="img/yaglama.jpg" alt="Kayseri Yağlaması" class="card-img">
+            <div class="card-body">
+              <span class="card-meta">Gastronomi</span>
+              <h3>Kayseri Yağlaması</h3>
+              <p>İncecik şebitlerin arasına kıymalı sos sürülerek kat kat hazırlanan, yoğurtla yenen geleneksel lezzet.</p>
+              <a href="yemekler.html" class="btn btn-outline">Tüm Yemekler</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="img/selcuklu-uygarligi-muzesi.jpg" alt="Selçuklu Uygarlığı Müzesi" class="card-img">
+            <div class="card-body">
+              <span class="card-meta">Tarih & Kültür</span>
+              <h3>Selçuklu Uygarlığı Müzesi</h3>
+              <p>1206 yılında yapılan Gevher Nesibe Şifahanesi içinde yer alan, dünyanın ilk tıp fakültesi ve müzesi.</p>
+              <a href="muzeler.html" class="btn btn-outline">Tüm Müzeler</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kayseri'den Kısa Bilgiler (Kaydırmalı) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-title" style="margin-bottom: 0;">Kayseri'den Kısa Bilgiler</h2>
+          <div class="slider-controls">
+            <button class="slider-btn" id="facts-prev" aria-label="Önceki">←</button>
+            <button class="slider-btn" id="facts-next" aria-label="Sonraki">→</button>
+          </div>
+        </div>
+
+        <div class="facts-slider" id="facts-slider">
+          <article class="info-fact-card">
+            <div class="fact-icon">📜</div>
+            <h3>Anadolu'nun İlk Yazılı Belgeleri</h3>
+            <p>Kültepe Kaniş-Karum kazılarında bulunan çivi yazılı kil tabletler, Anadolu tarihinin bilinen en eski yazılı ticaret belgeleridir.</p>
+          </article>
+
+          <article class="info-fact-card">
+            <div class="fact-icon">🏥</div>
+            <h3>Dünyanın İlk Tıp Fakültesi</h3>
+            <p>1206 yılında Selçuklu döneminde inşa edilen Gevher Nesibe Şifahanesi, tıp eğitimi verilen dünyanın ilk uygulamalı tıp medresesidir.</p>
+          </article>
+
+          <article class="info-fact-card">
+            <div class="fact-icon">🌬️</div>
+            <h3>Pastırmanın Sırrı: Erciyes Rüzgarı</h3>
+            <p>Kayseri pastırmasına eşsiz aromasını veren en önemli etken, Erciyes Dağı'ndan esen serin ve kuru rüzgarlarda doğal olarak kurutulmasıdır.</p>
+          </article>
+
+          <article class="info-fact-card">
+            <div class="fact-icon">🏛️</div>
+            <h3>Mimar Sinan'ın Memleketi</h3>
+            <p>Osmanlı'nın başmimarı Mimar Sinan, 1490 yılında Kayseri'nin Ağırnas köyünde doğmuş ve ilk taş işçiliği tecrübesini burada kazanmıştır.</p>
+          </article>
+
+          <article class="info-fact-card">
+            <div class="fact-icon">🥄</div>
+            <h3>Bir Kaşığa 40 Mantı</h3>
+            <p>Geleneksel Kayseri mantısının en önemli ölçütü inceliği ve küçüklüğüdür; ustalıkla açılan bir kaşığa tam 40 adet mantı sığdırılır.</p>
+          </article>
+
+          <article class="info-fact-card">
+            <div class="fact-icon">🦩</div>
+            <h3>300'den Fazla Kuş Türü</h3>
+            <p>Sultan Sazlığı Milli Parkı, tatlı ve tuzlu su ekosistemini bir arada barındırarak flamingolar dahil 300'ü aşkın kuş türüne ev sahipliği yapar.</p>
+          </article>
+
+          <article class="info-fact-card">
+            <div class="fact-icon">🧶</div>
+            <h3>Dünyaca Ünlü Bünyan Halısı</h3>
+            <p>İnce düğüm tekniği ve doğal kök boyalarıyla dokunan Kayseri ve Bünyan halıları, yüzyıllardır el sanatlarının en nadide örneklerindendir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kayseri Şehir Rehberi | Tüm Hakları Saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

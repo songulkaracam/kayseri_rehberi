@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kayseri Şehir Rehberi | İletişim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header-container">
+    <div class="container">
+      <div class="site-header-floating">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 40 40" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 2L5 15V32C5 34.2 6.8 36 9 36H31C33.2 36 35 34.2 35 32V15L20 2Z" fill="#b91c1c" />
+              <path d="M20 6L9 16V32H31V16L20 6Z" fill="#991b1b" />
+              <path d="M12 22H16V26H12V22ZM24 22H28V26H24V22ZM18 24H22V32H18V24ZM9 28H14V32H9V28ZM26 28H31V32H26V28Z" fill="#ffffff" opacity="0.9" />
+              <path d="M11 12L20 5L29 12L20 19L11 12Z" fill="#f59e0b" />
+            </svg>
+          </div>
+          <div class="logo-text">
+            <div class="logo-title">KAYSERİ <span>REHBERİ</span></div>
+            <div class="logo-subtitle">KÜLTÜR • DOĞA • GASTRONOMİ</div>
+          </div>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Ana Menü">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link"><span class="nav-icon">🏠</span> Ana Sayfa</a></li>
+            <li><a href="turistik.html" class="nav-link"><span class="nav-icon">🏔️</span> Turistik Yerler</a></li>
+            <li><a href="yemekler.html" class="nav-link"><span class="nav-icon">🍽️</span> Yemekler</a></li>
+            <li><a href="muzeler.html" class="nav-link"><span class="nav-icon">🏛️</span> Müzeler</a></li>
+            <li><a href="iletisim.html" class="nav-link active"><span class="nav-icon">✉️</span> İletişim</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-right">
+          <a href="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Kayseri" target="_blank" rel="noopener noreferrer" class="weather-badge" title="Kayseri Hava Durumunu Gör">
+            <span class="badge-icon">🏔️</span> Erciyes 3.917m • 12°C ☀️
+          </a>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Tema Değiştir">🌙</button>
+          <a href="turistik.html" class="btn-cta">Keşfetmeye Başla ➔</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section container">
+    <h1 class="section-title">İletişim ve Mekan Önerisi</h1>
+
+    <form id="contact-form" class="form-box" novalidate>
+      <div class="form-group">
+        <label for="name">Adınız Soyadınız</label>
+        <input type="text" id="name" name="name" class="form-control" required minlength="3" placeholder="Örn. Ahmet Yılmaz">
+        <span class="error-msg" id="name-error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-posta Adresiniz</label>
+        <input type="email" id="email" name="email" class="form-control" required placeholder="ornek@mail.com">
+        <span class="error-msg" id="email-error"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Öneriniz veya Mesajınız</label>
+        <textarea id="message" name="message" rows="4" class="form-control" required minlength="10" placeholder="Kayseri'de mutlaka görülmesi gereken yerler hakkında düşünceleriniz..."></textarea>
+        <span class="error-msg" id="message-error"></span>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width: 100%;">Gönder</button>
+      <div id="form-feedback" class="status-msg" style="display: none;"></div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kayseri Şehir Rehberi | CEN303 Web Mobil Programlama Final Projesi</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
