@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "baslik": "Erciyes Kayak Merkezi",
+    "kategori": "turistik",
+    "ozet": "3917 metre yüksekliğiyle İç Anadolu'nun zirvesi ve Türkiye'nin önde gelen kış turizmi merkezi.",
+    "konum": "Melikgazi / Kayseri",
+    "adres": "Erciyes Dağı, Hacılar / Melikgazi, Kayseri",
+    "saatler": "09:00 - 17:00 (Teleferik ve Pistler)",
+    "ucret": "Giriş ücretsiz (Teleferik ve skipass ücretli)",
+    "detay": "112 kilometreyi aşan pist uzunluğu, modern teleferik sistemleri ve dünya standartlarındaki tesisleriyle Türkiye'nin en gelişmiş kayak merkezlerinden biridir.",
+    "aktiviteler": [
+      "Kayak ve Snowboard yapmak",
+      "Teleferik ile zirve manzarasını izlemek",
+      "Kızak ve kar motoru turlarına katılmak",
+      "Dağ kafelerinde sucuk ekmek yemek"
+    ],
+    "resim": "img/erciyes.jpg"
+  },
+  {
+    "id": 2,
+    "baslik": "Kayseri Kalesi",
+    "kategori": "turistik",
+    "ozet": "Şehir merkezinde Roma döneminden günümüze ulaşan tarihi iç ve dış kale surları.",
+    "konum": "Cumhuriyet Meydanı / Kayseri",
+    "adres": "Cumhuriyet Mahallesi, Cumhuriyet Meydanı, Melikgazi / Kayseri",
+    "saatler": "Her gün 24 saat açık (İç kale müzesi: 08:30 - 17:30)",
+    "ucret": "Kale alanı ücretsiz",
+    "detay": "Roma, Bizans, Selçuklu ve Osmanlı dönemlerinin izlerini taşıyan kale, günümüzde kültür ve sanat etkinliklerinin merkezi olarak kullanılmaktadır.",
+    "aktiviteler": [
+      "Kale surlarında yürüyüş yapmak",
+      "İç kaledeki Kayseri Arkeoloji Müzesi'ni gezmek",
+      "Akşam ışıklandırması eşliğinde fotoğraf çekmek",
+      "Kale içindeki kafelerde dinlenmek"
+    ],
+    "resim": "img/kale.jpg"
+  },
+  {
+    "id": 3,
+    "baslik": "Cumhuriyet Meydanı ve Saat Kulesi",
+    "kategori": "turistik",
+    "ozet": "Şehrin kalbi sayılan meydan ve 1906 yılında inşa edilen Kayseri'nin simge yapılarından tarihi Saat Kulesi.",
+    "konum": "Melikgazi / Kayseri",
+    "adres": "Cumhuriyet Meydanı, Melikgazi / Kayseri",
+    "saatler": "Her gün 24 saat açık",
+    "ucret": "Ücretsiz",
+    "detay": "II. Abdülhamid döneminde 1906 yılında yaptırılan kesme taş Saat Kulesi, meydanın tam merkezinde yer alır ve şehrin buluşma noktasıdır.",
+    "aktiviteler": [
+      "Tarihi Saat Kulesi önünde fotoğraf çektirmek",
+      "Meydan çevresindeki tarihi han ve çarşıları gezmek",
+      "Tramvayla şehir turu yapmak",
+      "Çevredeki pastırmacılardan alışveriş yapmak"
+    ],
+    "resim": "img/cumhuriyet-meydani.jpg"
+  },
+  {
+    "id": 4,
+    "baslik": "Recep Tayyip Erdoğan Millet Bahçesi",
+    "kategori": "turistik",
+    "ozet": "Geniş yeşil alanları, yürüyüş parkurları, göletleri ve sosyal tesisleriyle şehrin en büyük dinlenme alanı.",
+    "konum": "Melikgazi / Kayseri",
+    "adres": "Yıldırım Beyazıt Mahallesi, Melikgazi / Kayseri",
+    "saatler": "Her gün 07:00 - 23:00",
+    "ucret": "Ücretsiz",
+    "detay": "Eski havaalanı arazisi üzerine kurulan dev park; biyolojik göleti, tematik bahçeleri, kütüphanesi ve spor alanlarıyla her yaştan ziyaretçiye hitap eder.",
+    "aktiviteler": [
+      "Biyolojik gölet çevresinde yürüyüş yapmak",
+      "Bisiklet yollarında sürüş yapmak",
+      "Millet Kıraathanesi'nde kitap okumak",
+      "Çocuk oyun alanlarında vakit geçirmek"
+    ],
+    "resim": "img/millet-bahcesi.jpg"
+  },
+  {
+    "id": 5,
+    "baslik": "Kapuzbaşı Şelaleleri",
+    "kategori": "turistik",
+    "ozet": "Aladağlar Milli Parkı içinde yer alan, kayalardan fışkıran 7 ayrı şelaleden oluşan doğa harikası.",
+    "konum": "Yahyalı / Kayseri",
+    "adres": "Kapuzbaşı Köyü, Aladağlar Milli Parkı, Yahyalı / Kayseri",
+    "saatler": "Her gün 08:00 - 20:00",
+    "ucret": "Yaya 30 TL / Otomobil 90 TL (Milli Park girişi)",
+    "detay": "Dünyanın en yüksek ikinci şelalesi olarak bilinen Kapuzbaşı, dağın bağrından doğrudan fışkıran buz gibi sularıyla yaz aylarında serinlemek için idealdir.",
+    "aktiviteler": [
+      "7 ayrı şelaleyi seyir teraslarından izlemek",
+      "Doğa yürüyüşü (trekking) yapmak",
+      "Şelale kenarındaki alanlarda piknik yapmak",
+      "Buz gibi suyun serinliğinde doğa fotoğrafçılığı yapmak"
+    ],
+    "resim": "img/kapuzbasi.jpg"
+  },
+  {
+    "id": 6,
+    "baslik": "Anadolu Harikalar Diyarı",
+    "kategori": "turistik",
+    "ozet": "Hayvanat bahçesi, bilim merkezi, su kayağı ve lunaparkıyla aileler için dev eğlence ve yaşam kompleksi.",
+    "konum": "Kocasinan / Kayseri",
+    "adres": "Erkilet Bulvarı, Kocasinan / Kayseri",
+    "saatler": "Her gün 09:00 - 19:00 (Bölümlere göre değişir)",
+    "ucret": "Park girişi ücretsiz (Hayvanat bahçesi ve tesisler ücretli)",
+    "detay": "İç Anadolu'nun en büyük eğlence ve rekreasyon alanlarından biri olan kompleks, içinde onlarca farklı aktivite alanını barındırır.",
+    "aktiviteler": [
+      "Kayseri Hayvanat Bahçesi'ni gezmek",
+      "Bilim Merkezi ve Planetaryum'u ziyaret etmek",
+      "Su kayağı (Sukaypark) parkurunda eğlenmek",
+      "Lunaparkta vakit geçirmek"
+    ],
+    "resim": "img/harikalar-diyari.jpg"
+  },
+  {
+    "id": 7,
+    "baslik": "Soğanlı Vadisi",
+    "kategori": "turistik",
+    "ozet": "Kapadokya'nın başlangıcı sayılan, kaya oyma kiliseleri, güvercinlikleri ve sıcak hava balonlarıyla ünlü tarihi vadi.",
+    "konum": "Yeşilhisar / Kayseri",
+    "adres": "Soğanlı Köyü, Yeşilhisar / Kayseri",
+    "saatler": "Her gün 08:30 - 17:30",
+    "ucret": "Vadi alanı ücretsiz (Ören yeri bölümleri MüzeKart ile)",
+    "detay": "Roma döneminden kalma kaya mezarları ve Bizans dönemine ait freskli kiliseleriyle tarih ve doğayı bir arada sunan huzurlu bir vadidir.",
+    "aktiviteler": [
+      "Sıcak hava balon turuna katılmak",
+      "Karabaş ve Kubbeli Kiliseleri gezmek",
+      "El yapımı meşhur Soğanlı bez bebeklerinden almak",
+      "Vadi boyunca doğa yürüyüşü yapmak"
+    ],
+    "resim": "img/soganli-vadisi.jpg"
+  },
+  {
+    "id": 8,
+    "baslik": "Sultan Sazlığı",
+    "kategori": "turistik",
+    "ozet": "Yüzlerce kuş türüne ev sahipliği yapan, sazlıkları ve nilüferleriyle ünlü koruma altındaki milli park.",
+    "konum": "Yeşilhisar / Kayseri",
+    "adres": "Ovaçiftlik Köyü, Yeşilhisar / Kayseri",
+    "saatler": "Her gün 08:00 - 19:00",
+    "ucret": "Milli Park girişi ücretli (Sandal turu ekstra)",
+    "detay": "Tatlı ve tuzlu su ekosistemlerinin bir arada bulunduğu nadir sulak alanlardan biridir. 300'den fazla kuş türüne ev sahipliği yapar.",
+    "aktiviteler": [
+      "Kuş gözlem kulelerinden flamingoları izlemek",
+      "Sazlıklar arasında ahşap iskelede yürümek",
+      "Tekne (sandal) turu ile nilüferleri görmek",
+      "Doğa ve yaban hayatı fotoğrafı çekmek"
+    ],
+    "resim": "img/sultan-sazligi.jpg"
+  },
+  {
+    "id": 9,
+    "baslik": "Kayseri Yağlaması",
+    "kategori": "yemek",
+    "ozet": "İncecik şebitlerin arasına kıymalı sos sürülerek kat kat hazırlanan, yoğurtla yenen geleneksel yemek.",
+    "konum": "Yöresel Mutfak",
+    "adres": "Kayseri Merkez ve Tüm Yöresel Restoranlar",
+    "detay": "Genellikle 10-12 kat ince açılmış şebit ekmeğinin her katına salçalı, soğanlı ve baharatlı kıyma harcı sürülerek hazırlanır.",
+    "aktiviteler": [
+      "Dörde bölüp çatala sararak sarımsaklı yoğurtla yemek",
+      "Yanında buz gibi yayık ayranı içmek"
+    ],
+    "resim": "img/yaglama.jpg"
+  },
+  {
+    "id": 10,
+    "baslik": "Kayseri Mantısı",
+    "kategori": "yemek",
+    "ozet": "Bir kaşığa 40 tane sığacak şekilde elde açılan, sarımsaklı yoğurt ve sumaklı sosla servis edilen meşhur lezzet.",
+    "konum": "Yöresel Mutfak",
+    "adres": "Kayseri Merkez ve Tüm Yöresel Restoranlar",
+    "detay": "Coğrafi işaretli Kayseri mantısı, çok küçük kareler halinde kesilip içine kıyma konularak özenle bohça şeklinde kapatılır.",
+    "aktiviteler": [
+      "Bol salçalı, tereyağlı sos ve sumakla tatlandırmak",
+      "Sulu veya susuz (tepsi mantısı) çeşitlerini denemek"
+    ],
+    "resim": "img/manti.jpg"
+  },
+  {
+    "id": 11,
+    "baslik": "Kayseri Sucuğu",
+    "kategori": "yemek",
+    "ozet": "Özel baharat karışımıyla yoğrulan ve Erciyes'in serin rüzgarında kurutulan meşhur yöresel sucuk.",
+    "konum": "Yöresel Mutfak",
+    "adres": "Pastırmacılar Çarşısı, Melikgazi / Kayseri",
+    "detay": "Dana eti, sarımsak, kimyon, yenibahar ve kırmızı biberle harmanlanarak doğal bağırsaklara doldurulur.",
+    "aktiviteler": [
+      "Mangalda veya tavada pişirip sıcak ekmekle yemek",
+      "Pastırmacılar Çarşısı'ndan taze kangal sucuk almak"
+    ],
+    "resim": "img/sucuk.jpg"
+  },
+  {
+    "id": 12,
+    "baslik": "Kayseri Pastırması",
+    "kategori": "yemek",
+    "ozet": "Doğal ortamda kurutulup çemenle kaplanan, incecik dilimlenerek sunulan dünyaca ünlü Kayseri pastırması.",
+    "konum": "Yöresel Mutfak",
+    "adres": "Pastırmacılar Çarşısı, Melikgazi / Kayseri",
+    "detay": "Erciyes'ten esen rüzgarın yardımıyla kurutulan etin, özel çemen karışımıyla kaplanmasıyla eşsiz bir aroma kazanır.",
+    "aktiviteler": [
+      "Antrikot, sırt veya kuşgömü çeşitlerini tatmak",
+      "Paçanga böreği veya pastırmalı yumurta denemek"
+    ],
+    "resim": "img/pastirma.jpg"
+  },
+  {
+    "id": 13,
+    "baslik": "Develi Cıvıklısı",
+    "kategori": "yemek",
+    "ozet": "Zırhta çekilmiş kuzu eti ve sebzelerin incecik hamur üzerinde taş fırında pişirilmesiyle yapılan coğrafi işaretli lezzet.",
+    "konum": "Develi / Kayseri",
+    "adres": "Develi İlçesi ve Kayseri Merkez Pide Fırınları",
+    "detay": "Etinin zırhla kıyılması ve pişerken suyunu kaybetmeden 'cıvık' kıvamda kalması bu pideye adını verir.",
+    "aktiviteler": [
+      "Taş fırından yeni çıkmış sıcak cıvıklıyı elle yemek",
+      "Yanında közlenmiş biber ve ayran tercih etmek"
+    ],
+    "resim": "img/develi-civiklisi.jpg"
+  },
+  {
+    "id": 14,
+    "baslik": "Kayseri Katmeri",
+    "kategori": "yemek",
+    "ozet": "Tahin ve tereyağı ile kat kat açılıp sacda veya fırında pişirilen, çıtır çıtır yöresel hamur işi.",
+    "konum": "Yöresel Mutfak",
+    "adres": "Kayseri Merkez Fırınları ve Kahvaltı Salonları",
+    "detay": "İçerisinde bol tahin ve tereyağı bulunan katmer, özellikle hafta sonu kahvaltılarının vazgeçilmezidir.",
+    "aktiviteler": [
+      "Sabah kahvaltısında taze demlenmiş çayla tüketmek",
+      "Tahinli veya sade çeşitlerini denemek"
+    ],
+    "resim": "img/kayseri-katmeri.jpg"
+  },
+  {
+    "id": 15,
+    "baslik": "Fırın Ağzı",
+    "kategori": "yemek",
+    "ozet": "Kuşbaşı kuzu eti, biber, domates ve sarımsağın taş fırında ağır ağır pişirilmesiyle hazırlanan geleneksel et yemeği.",
+    "konum": "Yöresel Mutfak",
+    "adres": "Kayseri Merkez Tarihi Taş Fırınlar",
+    "detay": "Bakır tepsilerde hazırlanan yemek, mahalle fırınlarının en ön kısmında (fırın ağzında) odun ateşinde pişirilir.",
+    "aktiviteler": [
+      "Sıcak tırnak pidesini yemeğin suyuna banarak yemek",
+      "Yanında sumaklı soğan salatası istemek"
+    ],
+    "resim": "img/firin-agzi.jpg"
+  },
+  {
+    "id": 16,
+    "baslik": "Kayseri Çemeni",
+    "kategori": "yemek",
+    "ozet": "Buyotu (çemen otu), sarımsak ve çeşitli baharatların harmanlanmasıyla yapılan, kahvaltıların vazgeçilmez sosu.",
+    "konum": "Yöresel Mutfak",
+    "adres": "Pastırmacılar Çarşısı, Melikgazi / Kayseri",
+    "detay": "Pastırmanın dışını kaplayan bu yoğun aromalı sos, Kayseri'de sade olarak kahvaltılarda ekmek üzerine sürülerek tüketilir.",
+    "aktiviteler": [
+      "Sıcak ekmeğin üzerine sürüp kahvaltıda yemek",
+      "Cevizli çemen çeşitlerinden satın almak"
+    ],
+    "resim": "img/cemen.jpg"
+  },
+  {
+    "id": 17,
+    "baslik": "Kayseri Arkeoloji Müzesi",
+    "kategori": "muze",
+    "ozet": "Kültepe Kaniş-Karum kazılarından çıkan Asur ve Hitit dönemine ait eşsiz eserlerin sergilendiği müze.",
+    "konum": "Kayseri Kalesi İçi",
+    "adres": "Cumhuriyet, Kazancılar Cd. No:2, 38350 Melikgazi/Kayseri",
+    "saatler": "Her gün 08:30 - 17:30",
+    "ucret": "200 TL (MüzeKart geçerli)",
+    "detay": "Anadolu'nun en eski yazılı belgeleri olan Asur Ticaret Kolonileri Çağı çivi yazılı kil tabletleri burada sergilenmektedir.",
+    "aktiviteler": [
+      "4000 yıllık Kültepe kil tabletlerini incelemek",
+      "Hitit ve Roma dönemi heykellerini görmek",
+      "Müze çıkışında Kayseri Kalesi'ni gezmek"
+    ],
+    "resim": "img/arkeoloji-muzesi.jpg"
+  },
+  {
+    "id": 18,
+    "baslik": "Milli Mücadele Müzesi",
+    "kategori": "muze",
+    "ozet": "Tarihi Kayseri Lisesi binasında yer alan, Kurtuluş Savaşı ve Kayseri'nin Milli Mücadele yıllarını anlatan müze.",
+    "konum": "Melikgazi / Kayseri",
+    "adres": "Tacettin Veli, İnönü Blv. No:72, 38050 Melikgazi/Kayseri",
+    "saatler": "Salı - Pazar: 09:00 - 17:00 (Pazartesi kapalı)",
+    "ucret": "Tam: 25 TL | Öğrenci: 15 TL (0-7 yaş & 65+ ücretsiz)",
+    "detay": "Sakarya Meydan Muharebesi döneminde son sınıf öğrencilerinin tamamı cepheye gidip şehit olduğu için 1921'de mezun veremeyen tarihi lisedir.",
+    "aktiviteler": [
+      "Tarihi sınıfları ve dönemin belgelerini gezmek",
+      "Sakarya şehidi öğrencilerin anı köşesini ziyaret etmek",
+      "Dijital canlandırmaları izlemek"
+    ],
+    "resim": "img/milli-mucadele-muzesi.jpg"
+  },
+  {
+    "id": 19,
+    "baslik": "Selçuklu Uygarlığı Müzesi",
+    "kategori": "muze",
+    "ozet": "1206 yılında yapılan Gevher Nesibe Şifahanesi içinde yer alan ve Selçuklu dönemini tanıtan tematik müze.",
+    "konum": "Kocasinan / Kayseri",
+    "adres": "Gevhernesibe, Tekin Sk. No:13, 38010 Kocasinan/Kayseri",
+    "saatler": "Salı - Pazar: 09:00 - 17:00 (Pazartesi kapalı)",
+    "ucret": "Tam: 25 TL | Öğrenci: 15 TL (MüzeKart geçersiz)",
+    "detay": "Dünyanın ilk tıp fakültesi ve hastanesi olarak bilinen Gevher Nesibe Medresesi, günümüzde Selçuklu tıp tarihi ve kültürünü anlatır.",
+    "aktiviteler": [
+      "Selçuklu dönemi tıp aletlerini ve müzikle tedavi odalarını görmek",
+      "Tarihi taş avluda yürüyüş yapmak",
+      "Mimar Sinan Parkı'nda dinlenmek"
+    ],
+    "resim": "img/selcuklu-uygarligi-muzesi.jpg"
+  },
+  {
+    "id": 20,
+    "baslik": "Çanakkale'den Cumhuriyet'e 100. Yıl Müzesi",
+    "kategori": "muze",
+    "ozet": "Çanakkale Savaşı'ndan Cumhuriyet'in ilanına uzanan süreci döneme ait objeler ve belgelerle sergileyen müze.",
+    "konum": "Talas / Kayseri",
+    "adres": "Kiçiköy, Ulus Sk. No:1, 38280 Talas/Kayseri",
+    "saatler": "Salı - Pazar: 10:00 - 18:00 (Pazartesi kapalı)",
+    "ucret": "Ücretsiz",
+    "detay": "Cumhuriyetin 100. yılı anısına açılan müzede, Çanakkale ve Kurtuluş Savaşı'ndan kalma nadir askeri objeler ve üniformalar yer alır.",
+    "aktiviteler": [
+      "Döneme ait orijinal askeri üniforma ve silahları incelemek",
+      "Tarihi fotoğraf ve belge arşivini gezmek"
+    ],
+    "resim": "img/100-yil-muzesi.jpg"
+  },
+  {
+    "id": 21,
+    "baslik": "Güpgüpoğlu Konağı Etnografya Müzesi",
+    "kategori": "muze",
+    "ozet": "15. yüzyıldan kalma tarihi konakta geleneksel Kayseri ev yaşamını, el sanatlarını ve kıyafetlerini sunan müze.",
+    "konum": "Melikgazi / Kayseri",
+    "adres": "Cumhuriyet, Mevlevi Cd. No:38 D:40, 38350 Melikgazi/Kayseri",
+    "saatler": "Salı - Pazar: 08:30 - 17:30 (Pazartesi kapalı)",
+    "ucret": "MüzeKart geçerli",
+    "detay": "Anadolu sivil mimarisinin en güzel örneklerinden biri olan konak; haremlik, selamlık ve avlu bölümlerinden oluşur.",
+    "aktiviteler": [
+      "Geleneksel Kayseri ev odalarını ve el işlemelerini görmek",
+      "Tarihi konağın ahşap tavan süslemelerini incelemek",
+      "Avluda fotoğraf çekmek"
+    ],
+    "resim": "img/gupgupoglu-konagi.jpg"
+  }
+]
