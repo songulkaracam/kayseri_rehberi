@@ -71,9 +71,8 @@ Bu projede zorlandığım kısımlarda yapay zekadan yardım aldım, diğer kıs
 - Detay penceresi (modal)
 - Hava durumu API bağlantısı
 - Üst menünün orta genişlikteki ekranlarda taşmasının düzeltilmesi
-- Aramada Türkçe büyük/küçük harf sorununun çözülmesi
 - Ana sayfadaki hava durumu bağlantısının düzeltilmesi
-- Bu README dosyasının hazırlanması
+- "Sayılarla Kayseri" kutuları
 
 **Kendi yaptığım kısımlar:**
 
@@ -81,3 +80,6 @@ Bu projede zorlandığım kısımlarda yapay zekadan yardım aldım, diğer kıs
 - Tasarım, renkler ve CSS düzeni
 - Mekan, yemek ve müze içeriklerinin ve görsellerinin hazırlanması
 - Karanlık mod, mobil menü ve iletişim formu
+- Aramada Türkçe büyük/küçük harf sorununun çözülmesi
+- Mekanların adres, saat ve ücret bilgilerini araştırma
+- Tarihçe bölümü ve zaman çizelgesi
