@@ -200,6 +200,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // Türkçe harflere uygun, büyük/küçük harf duyarsız arama metni (İ/I/ı/i eşit sayılır)
+  function normalizeText(text) {
+    return text.toLocaleLowerCase('tr').replace(/ı/g, 'i');
+  }
+
   function renderItems(list) {
     itemsContainer.textContent = '';
 
@@ -249,10 +254,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (searchInput) {
       searchInput.addEventListener('input', (e) => {
-        const query = e.target.value.trim().toLowerCase();
+        const query = normalizeText(e.target.value.trim());
         const filtered = categoryItems.filter((item) =>
-          item.baslik.toLowerCase().includes(query) ||
-          item.ozet.toLowerCase().includes(query)
+          normalizeText(item.baslik).includes(query) ||
+          normalizeText(item.ozet).includes(query)
         );
         renderItems(filtered);
       });
