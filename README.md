@@ -1,5 +1,8 @@
 # Kayseri Şehir Rehberi
 
+- **Canlı site:** https://songulkaracam.github.io/kayseri_rehberi/
+- **GitHub deposu:** https://github.com/songulkaracam/kayseri_rehberi
+
 CEN303 Web Mobil Programlama dersi final projesi. Kayseri'nin turistik yerlerini, yöresel yemeklerini ve müzelerini tanıtan, HTML, CSS ve JavaScript ile hazırlanmış bir şehir rehberi sitesidir.
 
 ## Sayfalar
@@ -60,6 +63,50 @@ kayseri_rehberi/
 │   └── main.js
 └── img/
 ```
+
+## Gereksinimlerin Karşılandığı Yerler
+
+| Gereksinim | Dosya ve satır |
+| --- | --- |
+| Ortak gezinme menüsü (`nav`) | 5 HTML sayfasının tamamı, ör. `index.html`, 34. satır |
+| Anlamsal etiketler | `index.html`: `header` 15, `main` 55, `section` 57, `article` 143, `footer` 234. satır |
+| Meta viewport | `index.html`, 5. satır |
+| Doğrulama nitelikli form | `iletisim.html`, 58-73. satırlar |
+| Görsellerde `alt` metni | `index.html`, 58. satır; `js/main.js`, 223-226. satırlar |
+| CSS değişkenleri (`:root`) | `css/style.css`, 2. satır |
+| Flexbox | `css/style.css`, 80. satır |
+| CSS Grid | `css/style.css`, 339. satır |
+| Medya sorguları | `css/style.css`, 474-528. satırlar |
+| Mobilde açılıp kapanan menü | `css/style.css`, 486. satır; `js/main.js`, 7. satır |
+| Geçiş ve animasyon | `css/style.css`: `transition` 149, `@keyframes` 573. satır |
+| `:hover` ve `:focus` | `css/style.css`, 152-153. satırlar |
+| Farklı olaylar (`addEventListener`) | `js/main.js`: `click` 7, `keydown` 168, `input` 256, `submit` 270, `scroll` 334. satır |
+| `createElement` ile dinamik kartlar | `js/main.js`, 208. satır |
+| Arama | `js/main.js`, 256. satır |
+| `classList` ile görünüm değiştirme | `js/main.js`, 8 ve 24. satırlar |
+| `fetch` ve `async/await` | `js/main.js`, 181-192. satırlar |
+| Yükleniyor ve hata durumları | `js/main.js`, 184 ve 198. satırlar |
+| `localStorage` (tema tercihi) | `js/main.js`, 15 ve 26. satırlar |
+| JavaScript ile form doğrulama | `js/main.js`, 270-311. satırlar |
+| `textContent` ile güvenli yazma | `js/main.js`, 233-239. satırlar (`innerHTML` kullanılmadı) |
+
+## Kullanılan API
+
+[Open-Meteo](https://open-meteo.com/): Kayseri'nin anlık sıcaklığı ve hava durumu için kullanıldı. API anahtarı gerektirmez (`js/main.js`, 346. satır).
+
+## Ekran Görüntüleri
+
+| Sayfa | Masaüstü | Telefon |
+| --- | --- | --- |
+| Ana Sayfa | <img src="img/ekran-goruntuleri/ana-sayfa-masaustu.jpg" alt="Ana Sayfa masaüstü görünümü" width="520"> | <img src="img/ekran-goruntuleri/ana-sayfa-telefon.jpg" alt="Ana Sayfa telefon görünümü" width="170"> |
+| Turistik Yerler | <img src="img/ekran-goruntuleri/turistik-masaustu.jpg" alt="Turistik Yerler masaüstü görünümü" width="520"> | <img src="img/ekran-goruntuleri/turistik-telefon.jpg" alt="Turistik Yerler telefon görünümü" width="170"> |
+| Yemekler | <img src="img/ekran-goruntuleri/yemekler-masaustu.jpg" alt="Yemekler masaüstü görünümü" width="520"> | <img src="img/ekran-goruntuleri/yemekler-telefon.jpg" alt="Yemekler telefon görünümü" width="170"> |
+| Müzeler | <img src="img/ekran-goruntuleri/muzeler-masaustu.jpg" alt="Müzeler masaüstü görünümü" width="520"> | <img src="img/ekran-goruntuleri/muzeler-telefon.jpg" alt="Müzeler telefon görünümü" width="170"> |
+| İletişim | <img src="img/ekran-goruntuleri/iletisim-masaustu.jpg" alt="İletişim masaüstü görünümü" width="520"> | <img src="img/ekran-goruntuleri/iletisim-telefon.jpg" alt="İletişim telefon görünümü" width="170"> |
+
+| Detay penceresi | Karanlık mod | Mobil menü |
+| --- | --- | --- |
+| <img src="img/ekran-goruntuleri/detay-penceresi.jpg" alt="Detay penceresi" width="350"> | <img src="img/ekran-goruntuleri/karanlik-mod.jpg" alt="Karanlık mod" width="350"> | <img src="img/ekran-goruntuleri/mobil-menu.jpg" alt="Açık mobil menü" width="170"> |
 
 ## Yapay Zeka Kullanımı
 
