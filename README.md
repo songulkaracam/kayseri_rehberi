@@ -154,6 +154,9 @@ Bu projede zorlandığım kısımlarda yapay zekadan yardım aldım, diğer kıs
 - Üst menünün orta genişlikteki ekranlarda taşmasının düzeltilmesi
 - Ana sayfadaki hava durumu bağlantısının düzeltilmesi
 - "Sayılarla Kayseri" kutuları
+- Ödev gereksinimlerinin kontrolü ve README dosyasının hazırlanması
+- Gereksinim tablosundaki satır numaralarının doğrulanması
+- GitHub Desktop ile commit/push işlemleri ve teslim öncesi son kontrol
 
 **Kendi yaptığım kısımlar:**
 
