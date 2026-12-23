@@ -1,5 +1,7 @@
 # Kayseri Şehir Rehberi
 
+**Songül Karaçam** · CEN303 Web Mobil Programlama Final Projesi
+
 - **Canlı site:** https://songulkaracam.github.io/kayseri_rehberi/
 - **GitHub deposu:** https://github.com/songulkaracam/kayseri_rehberi
 
@@ -37,6 +39,7 @@ Zorunlu teknik gereksinimlere ek olarak kullanıcı deneyimini ve etkileşimi ar
 - **Detay penceresi (modal) ve harita bağlantısı:** Kartlara tıklandığında mekanın adresini, ziyaret saatlerini, giriş ücretini ve Google Haritalar yol tarifi bağlantısını gösteren pencere. `ESC` tuşuyla veya pencere dışına tıklanarak kapatılabilir (`js/main.js`, 30-172. satırlar).
 - **Türkçe karakterlere uyumlu arama:** `İ/i` ve `I/ı` harflerini eşit sayan, büyük/küçük harf duyarsız arama (`js/main.js`, 204. satır).
 - **Sayfa kaydırma ilerleme çubuğu:** Sayfanın ne kadarının okunduğunu üst kısımda gösteren çubuk (`js/main.js`, 330-341. satırlar).
+- **Erişilebilirlik:** Tüm sayfalarda `lang="tr"`; ikon butonlarında `aria-label`; mobil menü butonunda JavaScript ile güncellenen `aria-expanded` (`js/main.js`, 9. satır); formda `label for` ile bağlanmış etiketler; klavyeyle `ESC` tuşu ile modal kapatma (`js/main.js`, 168-172. satırlar) ve bağlantı, buton ve form alanlarında `:focus` vurguları (`css/style.css`, 153, 308 ve 409. satırlar).
 - **Görsel kaynakları:** Kullanılan görsellerin kaynak ve lisans bilgileri README'de belirtildi.
 
 ## Kullanılan Teknolojiler
@@ -109,9 +112,42 @@ kayseri_rehberi/
 | Başarılı gönderimde geri bildirim | `iletisim.html`, 78. satır; `js/main.js`, 305-310. satırlar |
 | `textContent` ile güvenli yazma | `js/main.js`, 233-239. satırlar (`innerHTML` kullanılmadı) |
 
-## Kullanılan API
+## Kullanılan API ve Veri
 
 [Open-Meteo](https://open-meteo.com/): Kayseri'nin anlık sıcaklığı ve hava durumu için kullanıldı. API anahtarı gerektirmez (`js/main.js`, 346. satır).
+
+### Veri yapısı (`data.json`)
+
+Sitedeki 21 kayıt (8 turistik yer, 8 yemek, 5 müze) `data.json` dosyasında tutulur. Her sayfa `kategori` alanına göre kendi kayıtlarını filtreleyerek gösterir. Örnek kayıt:
+
+```json
+{
+  "id": 1,
+  "baslik": "Erciyes Kayak Merkezi",
+  "kategori": "turistik",
+  "ozet": "3917 metre yüksekliğiyle İç Anadolu'nun zirvesi ve Türkiye'nin önde gelen kış turizmi merkezi.",
+  "konum": "Melikgazi / Kayseri",
+  "adres": "Erciyes Dağı, Hacılar / Melikgazi, Kayseri",
+  "saatler": "09:00 - 17:00 (Teleferik ve Pistler)",
+  "ucret": "Giriş ücretsiz (Teleferik ve skipass ücretli)",
+  "detay": "112 kilometreyi aşan pist uzunluğu, modern teleferik sistemleri ve dünya standartlarındaki tesisleriyle Türkiye'nin en gelişmiş kayak merkezlerinden biridir.",
+  "aktiviteler": ["Kayak ve Snowboard yapmak", "Teleferik ile zirve manzarasını izlemek", "..."],
+  "resim": "img/erciyes.jpg"
+}
+```
+
+| Alan | Açıklama |
+| --- | --- |
+| `id` | Kayıt numarası |
+| `baslik` | Mekan, yemek veya müze adı |
+| `kategori` | `turistik`, `yemek` veya `muze` |
+| `ozet` | Kartta görünen kısa açıklama |
+| `konum` | Kartta görünen ilçe / bölge |
+| `adres` | Detay penceresindeki açık adres ve harita araması |
+| `saatler`, `ucret` | Ziyaret saatleri ve giriş ücreti (yalnızca turistik yer ve müzelerde) |
+| `detay` | Detay penceresindeki uzun açıklama |
+| `aktiviteler` | "Neler Yapabilirsiniz?" listesi |
+| `resim` | Görselin dosya yolu |
 
 
 ## 🖼️ Görsel Kaynakları ve Lisans Bilgisi (Image Credits & Licensing)
