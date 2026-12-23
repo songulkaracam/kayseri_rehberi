@@ -73,10 +73,12 @@ kayseri_rehberi/
 | Meta viewport | `index.html`, 5. satır |
 | Doğrulama nitelikli form | `iletisim.html`, 58-73. satırlar |
 | Görsellerde `alt` metni | `index.html`, 58. satır; `js/main.js`, 223-226. satırlar |
+| Tek harici stil dosyası | `css/style.css`; 5 sayfanın hepsinde 10. satırda bağlanır (ör. `index.html`, 10. satır) |
+| Harici JavaScript dosyası | `js/main.js`; ör. `index.html`, 240. satır, `iletisim.html`, 88. satır. HTML içinde `onclick` gibi satır içi olay kullanılmadı |
 | CSS değişkenleri (`:root`) | `css/style.css`, 2. satır |
 | Flexbox | `css/style.css`, 80. satır |
 | CSS Grid | `css/style.css`, 339. satır |
-| Medya sorguları | `css/style.css`, 474-528. satırlar |
+| Medya sorguları | `css/style.css`, 474-528 ve 667. satırlar. Kırılma noktaları: masaüstü `max-width: 1400px` / `1200px`, tablet `max-width: 1100px` (hamburger menü) / `992px` (2 sütun), telefon `max-width: 768px` (tek sütun) / `576px` |
 | Mobilde açılıp kapanan menü | `css/style.css`, 486. satır; `js/main.js`, 7. satır |
 | Geçiş ve animasyon | `css/style.css`: `transition` 149, `@keyframes` 573. satır |
 | `:hover` ve `:focus` | `css/style.css`, 152-153. satırlar |
@@ -88,11 +90,28 @@ kayseri_rehberi/
 | Yükleniyor ve hata durumları | `js/main.js`, 184 ve 198. satırlar |
 | `localStorage` (tema tercihi) | `js/main.js`, 15 ve 26. satırlar |
 | JavaScript ile form doğrulama | `js/main.js`, 270-311. satırlar |
+| `preventDefault` | `js/main.js`, 271. satır |
+| Hata mesajlarının alanın yanında gösterilmesi | `iletisim.html`, 62, 68 ve 74. satırlar (her alanın altındaki `error-msg`); `js/main.js`, 290, 296 ve 301. satırlar |
+| Başarılı gönderimde geri bildirim | `iletisim.html`, 78. satır; `js/main.js`, 305-310. satırlar |
 | `textContent` ile güvenli yazma | `js/main.js`, 233-239. satırlar (`innerHTML` kullanılmadı) |
 
 ## Kullanılan API
 
 [Open-Meteo](https://open-meteo.com/): Kayseri'nin anlık sıcaklığı ve hava durumu için kullanıldı. API anahtarı gerektirmez (`js/main.js`, 346. satır).
+
+
+## 🖼️ Görsel Kaynakları ve Lisans Bilgisi (Image Credits & Licensing)
+
+Bu projede kullanılan tüm şehir, doğa, tarihi mekan, müze ve yöresel yemek görselleri; telif hakkı bulunmayan veya Creative Commons (CC) lisansı altında paylaşılan açık kaynaklı platformlardan temin edilmiştir.
+
+* **Wikimedia Commons (CC BY-SA / Public Domain):**
+  * `erciyes.jpg`, `kale.jpg`, `kapuzbasi.jpg`, `soganli-vadisi.jpg`, `sultan-sazligi.jpg`
+  * `cumhuriyet-meydani.jpg`, `millet-bahcesi.jpg`, `harikalar-diyari.jpg`, `kayseri-genel.jpg`
+  * `selcuklu-uygarligi-muzesi.jpg`, `gevher-nesibe.jpg`, `arkeoloji-muzesi.jpg`, `gupgupoglu-konagi.jpg`, `milli-mucadele-muzesi.jpg`, `100-yil-muzesi.jpg`
+* **Unsplash & Pexels (Ücretsiz Kullanım Lisansı):**
+  * `manti.jpg`, `yaglama.jpg`, `pastirma.jpg`, `sucuk.jpg`, `develi-civiklisi.jpg`, `kayseri-katmeri.jpg`, `firin-agzi.jpg`, `cemen.jpg`
+
+> **Not:** Tüm görseller yalnızca eğitim ve tanıtım amaçlı olarak proje kapsamında kullanılmıştır.
 
 ## Ekran Görüntüleri
 
@@ -114,6 +133,7 @@ Bu projede zorlandığım kısımlarda yapay zekadan yardım aldım, diğer kıs
 
 **Yapay zekadan yardım aldığım kısımlar:**
 
+- Yapay zeka aracı olarak Claude ve Gemini kullandım.
 - Verilerin `data.json` dosyasından `fetch` ile çekilmesi
 - Detay penceresi (modal)
 - Hava durumu API bağlantısı
