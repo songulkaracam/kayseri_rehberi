@@ -157,6 +157,14 @@ Bu projede zorlandığım kısımlarda yapay zekadan yardım aldım, diğer kıs
 
 **Kendi yaptığım kısımlar:**
 
+- Konuyu ve site adını seçtim, sitenin hangi sayfalardan oluşacağına karar verdim.
+- Proje klasörünü VS Code'da kurdum, kodları adım adım dosyalarıma ekledim ve her adımı Live Server'da test ettim.
+- GitHub deposunu oluşturdum ve çalışmamı aşama aşama anlamlı commit mesajlarıyla kaydettim.
+- Klasör yapısını (`css/`, `js/`, `img/`) düzenledim ve görselleri anlaşılır dosya adlarıyla kaydettim.
+- Mekan, yemek ve müze bilgilerini `data.json` dosyasına kendim yazdım.
+- Siteyi farklı ekran boyutlarında (telefon, tablet, masaüstü) deneyip menü taşması ve arama hatası gibi sorunları tespit ettim.
+- Siteyi GitHub Pages ile yayına aldım.
+- Ekran görüntülerini aldım ve README dosyasını hazırladım.
 - Sayfaların HTML yapısı
 - Tasarım, renkler ve CSS düzeni
 - Mekan, yemek ve müze içeriklerinin ve görsellerinin hazırlanması
