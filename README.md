@@ -193,6 +193,9 @@ Bu projede zorlandığım kısımlarda yapay zekadan yardım aldım, diğer kıs
 - Ödev gereksinimlerinin kontrolü ve README dosyasının hazırlanması
 - Gereksinim tablosundaki satır numaralarının doğrulanması
 - GitHub Desktop ile commit/push işlemleri ve teslim öncesi son kontrol
+- Hata veren kodlarda hatanın nedenini bulma ve çözüm önerisi alma
+- Yazdığım kodun nasıl çalıştığını anlamak için açıklama isteme (ör. `async/await`, `addEventListener`)
+- Kodun okunabilirliği için değişken ve fonksiyon adlarının düzenlenmesi
 
 **Kendi yaptığım kısımlar:**
 
