@@ -25,6 +25,20 @@ CEN303 Web Mobil Programlama dersi final projesi. Kayseri'nin turistik yerlerini
 - Open-Meteo API ile canlı Kayseri hava durumu
 - İletişim formunda alan doğrulama (form gösterim amaçlıdır, mesajlar bir sunucuya gönderilmez)
 
+## Ek Özellikler (Yönerge Dışı Artı Değerler)
+
+Zorunlu teknik gereksinimlere ek olarak kullanıcı deneyimini ve etkileşimi artırmak amacıyla projeye şu özellikler dahil edilmiştir:
+
+- **5 sayfa:** Yönergede istenen 3 sayfa yerine Ana Sayfa, Turistik Yerler, Yemekler, Müzeler ve İletişim olmak üzere 5 sayfa hazırlandı.
+- **Canlı hava durumu (Open-Meteo API):** Üst menüde Kayseri'nin anlık sıcaklığı ve hava durumu ikonu API'den çekilerek gösterilir (`js/main.js`, 344. satır).
+- **Kayseri tarihçesi ve zaman çizelgesi:** Ana sayfada Asur-Hitit döneminden Cumhuriyet'e kadar şehrin geçmişini dönemlere ayıran zaman çizelgesi (`index.html`, 95-136. satırlar).
+- **"Sayılarla Kayseri" kartları:** Erciyes'in yüksekliği, Kültepe'nin tarihi, coğrafi işaretli lezzet ve müze sayısını öne çıkaran bilgi kutuları (`index.html`, 71-92. satırlar).
+- **"Kayseri'den Kısa Bilgiler" kaydırmalı kartları:** Önceki/sonraki butonlarıyla kaydırılan bilgi kartları (`index.html`, 187. satır; `js/main.js`, 315-327. satırlar).
+- **Detay penceresi (modal) ve harita bağlantısı:** Kartlara tıklandığında mekanın adresini, ziyaret saatlerini, giriş ücretini ve Google Haritalar yol tarifi bağlantısını gösteren pencere. `ESC` tuşuyla veya pencere dışına tıklanarak kapatılabilir (`js/main.js`, 30-172. satırlar).
+- **Türkçe karakterlere uyumlu arama:** `İ/i` ve `I/ı` harflerini eşit sayan, büyük/küçük harf duyarsız arama (`js/main.js`, 204. satır).
+- **Sayfa kaydırma ilerleme çubuğu:** Sayfanın ne kadarının okunduğunu üst kısımda gösteren çubuk (`js/main.js`, 330-341. satırlar).
+- **Görsel kaynakları:** Kullanılan görsellerin kaynak ve lisans bilgileri README'de belirtildi.
+
 ## Kullanılan Teknolojiler
 
 - HTML5
